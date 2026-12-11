@@ -1,0 +1,89 @@
+/* =========================
+   Primitive Tokens
+========================= */
+
+:root {
+  /* Indigo */
+  --indigo-500: #4F46E5;
+  --indigo-600: #4338CA;
+  --indigo-400: #818CF8;
+  /* dark */
+  --darkBlue: #180cf5;
+  /* light */
+  --lightBlue: #fff;
+  --lightBluereal:#aaa6ef;
+  /* Cyan */
+  --cyan-500: #06B6D4;
+  --cyan-400: #22D3EE;
+
+  /* Neutral */
+  --neutral-50: #F8FAFC;
+  --neutral-100: #F1F5F9;
+  --neutral-200: #E2E8F0;
+  --neutral-400: #94A3B8;
+  --neutral-600: #475569;
+  --neutral-800: #1E293B;
+  --neutral-900: #0F172A;
+
+  /* Status */
+  --green-500: #16A34A;
+  --red-500: #DC2626;
+  --amber-600: #D97706;
+  --blue-600: #0284C7;
+}
+
+/* =========================
+   Semantic Tokens - Light
+========================= */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-primary: var(--indigo-500);
+  --color-primary-hover: var(--indigo-600);
+  --color-secondary: var(--cyan-500);
+  --color-dark: var(--darkBlue);
+  --text-dark: var(--lightBlue);
+  --color-light: var(--lightBluereal);
+  --text-light: var(--darkBlue);
+
+  --color-text: var(--neutral-900);
+  --color-text-muted: var(--neutral-600);
+
+  --color-border: var(--neutral-200);
+  --color--primary:var(--neutral-50);
+  --color--secondart:var(--neutral-900);
+  --color-success: var(--green-500);
+  --color-danger: var(--red-500);
+  --color-warning: var(--amber-600);
+  --color-info: var(--blue-600);
+}
+
+
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-dark: var(--darkBlue);
+  --text-dark: var(--lightBlue) ;
+  --color-light: var(--lightBlue);
+  --text-light: var(--darkBlue);
+
+  --color-primary: var(--indigo-400);
+  --color-primary-hover: var(--indigo-500);
+  --color-secondary: var(--cyan-400);
+
+  --color-background: var(--neutral-900);
+  --color-surface: var(--neutral-800);
+  --color--primary:var(--neutral-50);
+  --color--secondart:var(--neutral-900);
+  --color-text: var(--neutral-50);
+  --color-text-muted: var(--neutral-400);
+
+  --color-border: #334155;
+
+  --color-success: #4ADE80;
+  --color-danger: #F87171;
+  --color-warning: #e7d8b4;
+  --color-info: #38BDF8;
+}
